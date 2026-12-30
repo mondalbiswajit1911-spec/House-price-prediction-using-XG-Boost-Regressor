@@ -12,7 +12,7 @@
 - Dropped `id`, `date`
 
 ## Model
-- XGBRegressor (n_estimators=500, learning_rate=0.05, max_depth=6, subsample=0.8, colsample_bytree=0.8)
+- XGBRegressor (n_estimators=500, learning_rate=0.05, max_depth=6, subsample=0.8 , colsample_bytree=0.8)
 - Train/test split: 80/20, random_state=42
 
 ## Results (test set)
